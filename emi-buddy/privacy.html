@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · EMI Buddy</title>
+<meta name="description" content="How EMI Buddy handles your data: everything stays on your phone, encrypted.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./">EMI Buddy</a><nav><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="./#support">Support</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective 2 December 2026 · EMI Buddy for Android, by Mavunori</p>
+
+<div class="summary">
+  <p><strong>The short version.</strong> Your loans, payments and reminders stay on your phone, in an encrypted database. We have no servers, no accounts, no ads and no analytics, so we never receive your records. If you choose Google Drive backup, the file is encrypted on your phone with a password only you know before it goes to your own Drive.</p>
+</div>
+
+<h2>Who we are</h2>
+<p>EMI Buddy is made by Mavunori ("we", "us"). This policy explains what the app does with information. Contact us at <a href="mailto:mavunorii@gmail.com">mavunorii@gmail.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<p>Everything you enter: debts and loans, lenders, amounts, interest rates, EMI dates, payments, credit cards and card EMIs, reminders, and optional profile figures such as monthly income and essential expenses. This data is stored only on your device, in a database encrypted with a key held in Android's secure key store. We cannot see it, and it is not sent anywhere unless you take one of the actions below.</p>
+<p>Your app lock PIN is stored as a protected hash, and fingerprint or face unlock is handled entirely by Android. We never receive biometric data.</p>
+
+<h2>When data leaves your phone, and only because you chose it</h2>
+<h3>Backup files you save</h3>
+<p>You can make an encrypted backup file and save it wherever you pick using Android's file picker. The file is encrypted with AES-256-GCM using a password you choose. We don't keep the password, so if you lose it nobody can open the backup, including us.</p>
+
+<h3>Google Drive backup (optional, Pro)</h3>
+<p>If you connect Google Drive:</p>
+<ul>
+  <li><strong>Sign-in is used only for Drive backup.</strong> The app asks Google for one permission, <code>drive.appdata</code>, which lets it read and write files in a hidden folder that belongs to EMI Buddy inside your Drive. It cannot see, change or delete any of your other files.</li>
+  <li><strong>Backups are encrypted before upload.</strong> Each backup is encrypted on your phone with your backup password, the same way as a saved file. Google stores a file it cannot read, and so cannot we.</li>
+  <li>The app reads your Google account's email address only to show which Drive is connected. We don't receive your name, contacts or anything else.</li>
+  <li>If you turn on weekly automatic backup, your backup password is saved in Android's secure key store on your phone so the app can make backups without asking. You can remove it at any time in the app.</li>
+  <li>The app keeps your five most recent backups and deletes older ones. Disconnecting stops backups and removes the saved password; backups already in Drive stay there until you delete them or remove EMI Buddy's access in your Google Account settings.</li>
+</ul>
+<p>Your use of Google Drive is also covered by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
+
+<h3>Exports and reports</h3>
+<p>You can export your data as JSON or CSV, or share a loan report. These files are not encrypted. They go only where you send them.</p>
+
+<h3>Purchases</h3>
+<p>EMI Buddy Pro is sold through Google Play. Google handles payment, and we never see your card or bank details. The app asks Google Play whether you own Pro and stores only your plan and its status on your phone. See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>.</p>
+
+<h3>Emails you send us</h3>
+<p>If you contact support, we receive what you write and your email address, and use them only to reply. The app's "Contact support" option fills in only your app version, which you can edit before sending. Nothing is sent automatically.</p>
+
+<h2>What we don't do</h2>
+<ul>
+  <li>No accounts with us, no servers holding your data.</li>
+  <li>No advertising, no ad IDs, no tracking, no analytics, no crash-reporting services.</li>
+  <li>No access to SMS, contacts, call logs, location, photos or other files.</li>
+  <li>We never sell or share personal data.</li>
+</ul>
+
+<h2>Permissions the app uses</h2>
+<ul>
+  <li><strong>Notifications</strong>, to remind you of EMI dates. Reminders are scheduled on your phone.</li>
+  <li><strong>Run at startup</strong>, to put reminders back after your phone restarts.</li>
+  <li><strong>Biometrics</strong>, if you choose fingerprint or face unlock.</li>
+  <li><strong>Internet</strong>, used only for Google Drive backup and restore, and by Google Play for purchases.</li>
+</ul>
+
+<h2>Keeping and deleting data</h2>
+<p>Your data stays until you delete it. "Delete all data" in Settings permanently erases everything on the phone, including the encryption key. Uninstalling the app removes it too. Backup files you saved, and backups in your Google Drive, are under your control: delete them in your file manager or Drive. You can remove EMI Buddy's Drive access at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</p>
+
+<h2>Security</h2>
+<p>The database is encrypted on the device, backups use AES-256-GCM with a key derived from your password, and the app can lock itself with a PIN or biometrics and hide its preview in recent apps. No method is perfect: keep your phone and passwords safe.</p>
+
+<h2>Your rights</h2>
+<p>Because your records are kept on your device rather than by us, you can view, correct, export and erase them directly in the app at any time. Under India's Digital Personal Data Protection Act, 2023 and similar laws, you can also contact us with any request or complaint about personal data, at <a href="mailto:mavunorii@gmail.com">mavunorii@gmail.com</a>.</p>
+
+<h2>Children</h2>
+<p>EMI Buddy is meant for adults managing their own finances and is not directed at children under 18.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we'll update this page and the date above. If a change affects how your data leaves your phone, we'll tell you in the app first.</p>
+</main>
+<footer>© 2026 Mavunori · <a href="terms.html">Terms</a> · <a href="./#support">Support</a></footer>
+</body>
+</html>
